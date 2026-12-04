@@ -45,3 +45,4 @@ Euer GLB unter `public/models/fun-palace.glb` ablegen. Ohne Datei wird ein **sch
 
 Die Texte sind als didaktischer Startpunkt geschrieben und sollten im Studienprojekt mit eigener Analyse, Quellen und Bildnachweisen ergänzt werden. Bilder aus Archiven sind nicht automatisch frei nutzbar.
 # fun-palace
+# fun-palace
